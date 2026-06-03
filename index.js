@@ -29,3 +29,5 @@ class Carrinho {
 const celular = new Produto("Iphone", 5000);
 const meuCarrinho = new Carrinho();
 meuCarrinho.adicionarProduto(celular);
+console.log(celular.exibirInfo());
+console.log(meuCarrinho.itens[0].exibirInfo());
